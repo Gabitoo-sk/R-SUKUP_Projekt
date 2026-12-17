@@ -4,7 +4,7 @@
 ## FreakLabs skupina
 ----------------------------------------------------
 | Ako odkušat |
-1. stiahniťe si .zip subor rsukup_new.zip v **Releases**
+1. stiahniťe si .zip subor [rsukup_new.zip](https://github.com/Gabitoo-sk/R-SUKUP_Projekt/releases/tag/hlavne) v **Releases**
 2. exhrahujťe subor na ľubolne miesto (**nedavajťe** ho do priečinkou C:\Program Files a C:\Program Files(x84))
 3. po extrakcii chodťe do podprečiku rsukup    
    rsukup_new    
