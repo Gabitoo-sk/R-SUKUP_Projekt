@@ -13,5 +13,5 @@
 4. v tomto subore spuste **cmd** (prikazovy riadok)
 5. v nom spustiťe prikaz `npm run dev`
 6. po spusteni projektu chodťe na lokalnu adresu `localhost:3000/admin/login`
-7. prihlasovacie udaje su email: **admin@example.sk** a heslo: **admin123**
+7. prihlasovacie udaje su email: `admin@example.sk` a heslo: `admin123`
 8. po prihlaseni si môžte viskušat nastroj
