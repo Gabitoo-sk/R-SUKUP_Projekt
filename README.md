@@ -1,7 +1,7 @@
-# R-SUKUP_Projekt
+# R-SUKUP Projekt
 ----------------------------------------------------
-## FreakLabs skupina
 ## Konferenčny Registračny system ANS
+## FreakLabs skupina
 ----------------------------------------------------
 | Ako odkušat |
 1. stiahniťe si .zip subor rsukup_new.zip
