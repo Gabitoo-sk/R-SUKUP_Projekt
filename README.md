@@ -5,13 +5,13 @@
 ----------------------------------------------------
 | Ako odkušat |
 1. stiahniťe si .zip subor rsukup_new.zip
-2. exhrahujťe subor na ľubolne miesto (**nedavajťe** ho do priečinku C:\Program Files a C:\Program Files(x84))
+2. exhrahujťe subor na ľubolne miesto (**nedavajťe** ho do priečinkou C:\Program Files a C:\Program Files(x84))
 3. po extrakcii chodťe do podprečiku rsukup    
    rsukup_new    
    &emsp; └ **rsukup**    
    &emsp;&emsp; └ subori projektu...   
-4. v tomto subore spuste **cmd** (prikazovy riadok)
+4. v tomto subore spustite **cmd** (prikazovy riadok)
 5. v nom spustiťe prikaz `npm run dev`
 6. po spusteni projektu chodťe na lokalnu adresu `localhost:3000/admin/login`
-7. prihlasovacie udaje su email: `admin@example.sk` a heslo: `admin123`
+7. prihlasovacie udaje su email: `admin@example.com` a heslo: `admin123`
 8. po prihlaseni si môžte viskušat nastroj
