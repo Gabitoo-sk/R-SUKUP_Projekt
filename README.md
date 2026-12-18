@@ -1,4 +1,5 @@
 # R-SUKUP Projekt
+![R-SUKUP logo](https://github.com/Gabitoo-sk/R-SUKUP_Projekt/blob/main/logo.png?raw=true)
 ----------------------------------------------------
 ## Konferenčny Registračny system ANS
 ## FreakLabs skupina
